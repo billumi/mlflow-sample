@@ -1,0 +1,9 @@
+mlflow
+dvc
+prefect
+scikit-learn
+pandas
+fastapi
+python-multipart
+uvicorn
+
